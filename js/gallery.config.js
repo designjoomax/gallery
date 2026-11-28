@@ -21,24 +21,6 @@ window.JOOMAX_GALLERY = {
       ]
     },
     {
-      "id": "ulang-tahun",
-      "title": "ID Card",
-      "date": "2025-12-16",
-      "category": "Atribut",
-      "cover": "",
-      "desc": "Joyroom x USAMS",
-      "photos": [
-        {
-          "src": "print-joomax-id-card-page1-mvynb2q9q5.webp",
-          "caption": "Joyroom - ID Card"
-        },
-        {
-          "src": "print-joomax-id-card-page2-mvynb2wq2d.webp",
-          "caption": "Usams - ID Card"
-        }
-      ]
-    },
-    {
       "id": "rapat-tahunan",
       "title": "Bulan Puasa",
       "date": "2026-12-03",
@@ -63,6 +45,42 @@ window.JOOMAX_GALLERY = {
           "caption": "Pondok Patin"
         }
       ]
+    },
+    {
+      "id": "struktur",
+      "title": "Information",
+      "date": "2027-01-01",
+      "category": "Atribut",
+      "cover": "",
+      "desc": "",
+      "photos": [
+        "Struktur-JOOMAX.webp",
+        "Print-Joomax-ID-Card-Page1.webp",
+        "Print-Joomax-ID-Card-Page2.webp"
+      ]
+    }
+  ],
+  "_hidden_albums": [
+    {
+      "at": 1,
+      "item": {
+        "id": "ulang-tahun",
+        "title": "ID Card",
+        "date": "2027-01-01",
+        "category": "Atribut",
+        "cover": "",
+        "desc": "Joyroom x USAMS",
+        "photos": [
+          {
+            "src": "print-joomax-id-card-page1-mvynb2q9q5.webp",
+            "caption": "Joyroom - ID Card"
+          },
+          {
+            "src": "print-joomax-id-card-page2-mvynb2wq2d.webp",
+            "caption": "Usams - ID Card"
+          }
+        ]
+      }
     }
   ]
 };
